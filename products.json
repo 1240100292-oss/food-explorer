@@ -1,0 +1,140 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Smoky Cheese Burger",
+      "category": "Burgers",
+      "price": 850,
+      "description": "Juicy beef patty with melted cheddar, fresh tomato, onion and lettuce in a toasted sesame bun.",
+      "image": "/images/burger.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Chicken Supreme Pizza",
+      "category": "Pizza",
+      "price": 1450,
+      "description": "Thin crust pizza loaded with chicken chunks, olives, capsicum and red peppers.",
+      "image": "/images/chicken-pizza.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Paneer Tikka Pizza",
+      "category": "Pizza",
+      "price": 1350,
+      "description": "Hand-tossed pizza topped with spicy paneer tikka, onions, tomato and fresh coriander.",
+      "image": "/images/paneer-pizza.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Tandoori Chicken Platter",
+      "category": "Pizza",
+      "price": 1850,
+      "description": "Grilled tandoori chicken legs served with tikka pizza, dips and a fresh salad.",
+      "image": "/images/tandoori-platter.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Grilled Club Sandwich",
+      "category": "Sandwiches",
+      "price": 550,
+      "description": "Toasted triple-layer sandwich with cucumber, tomato, lettuce and cheese.",
+      "image": "/images/club-sandwich.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Tomato Fusilli Pasta",
+      "category": "Pasta",
+      "price": 750,
+      "description": "Spiral pasta in a tangy tomato sauce with capers, cherry tomatoes and basil.",
+      "image": "/images/tomato-pasta.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Shrimp Fettuccine",
+      "category": "Pasta",
+      "price": 1250,
+      "description": "Ribbon pasta tossed with garlic shrimp, tomatoes and fresh parsley.",
+      "image": "/images/shrimp-pasta.jpg"
+    },
+    {
+      "id": 8,
+      "name": "Creamy Chicken Pasta",
+      "category": "Pasta",
+      "price": 950,
+      "description": "Rich and creamy pasta with grilled chicken pieces and spring onions.",
+      "image": "/images/creamy-chicken-pasta.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Mac & Cheese Cups",
+      "category": "Pasta",
+      "price": 600,
+      "description": "Cheesy baked macaroni served in take-away cups with a crunchy top.",
+      "image": "/images/mac-cheese.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Fettuccine Takeaway Box",
+      "category": "Pasta",
+      "price": 700,
+      "description": "Wide pasta ribbons in a spicy red sauce, packed in a take-away box.",
+      "image": "/images/pasta-box.jpg"
+    },
+    {
+      "id": 11,
+      "name": "Crispy French Fries",
+      "category": "Fast Food",
+      "price": 300,
+      "description": "Golden, crispy potato fries with a pinch of salt.",
+      "image": "/images/fries.jpg"
+    },
+    {
+      "id": 12,
+      "name": "Crunchy Tacos",
+      "category": "Fast Food",
+      "price": 650,
+      "description": "Three crunchy taco shells filled with seasoned meat, lettuce, tomato and cheese.",
+      "image": "/images/tacos.jpg"
+    },
+    {
+      "id": 13,
+      "name": "Spicy Chicken Wings",
+      "category": "Fast Food",
+      "price": 900,
+      "description": "Hot and spicy glazed wings served with celery sticks and a creamy dip.",
+      "image": "/images/wings.jpg"
+    },
+    {
+      "id": 14,
+      "name": "Chicken Nuggets",
+      "category": "Fast Food",
+      "price": 550,
+      "description": "Crispy golden nuggets served with ketchup.",
+      "image": "/images/nuggets.jpg"
+    },
+    {
+      "id": 15,
+      "name": "Onion Rings",
+      "category": "Fast Food",
+      "price": 400,
+      "description": "Thick onion rings in a crunchy batter with a ketchup dip.",
+      "image": "/images/onion-rings.jpg"
+    },
+    {
+      "id": 16,
+      "name": "Chocolate Sprinkle Donut",
+      "category": "Desserts",
+      "price": 350,
+      "description": "Soft donut with chocolate glaze and colourful sprinkles.",
+      "image": "/images/donut.jpg"
+    },
+    {
+      "id": 17,
+      "name": "Chocolate Milkshake",
+      "category": "Drinks",
+      "price": 450,
+      "description": "Thick chocolate milkshake with whipped cream, chocolate sauce and a cherry on top.",
+      "image": "/images/milkshake.jpg"
+    }
+  ]
+}

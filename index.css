@@ -1,0 +1,140 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  color: #222;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #222;
+  color: white;
+  padding: 15px 30px;
+}
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+.message {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 18px;
+}
+.error {
+  color: red;
+}
+.filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.filters input {
+  flex: 1;
+  padding: 10px;
+}
+.filters select {
+  padding: 10px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+}
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+.category {
+  color: gray;
+  font-size: 14px;
+}
+.price {
+  font-weight: bold;
+  color: #d35400;
+}
+button {
+  background: #d35400;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+.detail {
+  display: flex;
+  gap: 30px;
+  margin-top: 20px;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+.detail img {
+  width: 400px;
+  max-width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: white;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+.cart-item img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+.cart-name {
+  flex: 1;
+}
+.cart-name h4,
+.cart-name p {
+  margin: 3px 0;
+}
+.quantity {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.cart-total {
+  width: 90px;
+  font-weight: bold;
+}
+.remove {
+  background: #c0392b;
+}
+.summary {
+  text-align: right;
+  margin-top: 20px;
+}
